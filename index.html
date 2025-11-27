@@ -1,0 +1,168 @@
+</HTML>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Clock’s Coffee</title>
+  <link rel="stylesheet" href="styles.css/styles.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  
+   <header>
+    <h1>Mr. Clock’s Coffee</h1>
+    <nav class="menu">
+      <button id="menuBtn">☰</button>
+      <ul id="menuList">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#productos" class="nav-link">Productos</a></li>
+        <li><a href="#historia" class="nav-link">Historia</a></li>
+        <li><a href="#promociones" class="nav-link">Promociones</a></li>
+        <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+        <li><a href="#pedido" class="nav-link">Pedido</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button id="modoLectura">🕮 Modo lectura</button>
+     <select id="traductor">
+  <option value="es">Español</option>
+  <option value="en">English</option>
+  </select>
+
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section active">
+      <h2 data-es="El momento perfecto para un café" data-en="Your perfect coffee moment">
+        El momento perfecto para un café
+      </h2>
+      <p data-es="Sabores artesanales hechos con pasión." data-en="Handcrafted flavors made with love.">
+        Sabores artesanales hechos con pasión.
+      </p>
+      <video autoplay muted loop id="videoFondo">
+        <source src="https://www.pexels.com/es-es/download/video/3044454/" type="video/mp4">
+      </video>
+    </section>
+
+     <section id="productos" class="section">
+      <h2 data-es="Nuestros Productos" data-en="Our Products"</h2>
+
+
+    <!-- Café -->
+    <div class="categoria">
+      <h3>Café</h3>
+      <div class="productos-grid">
+        <div class="producto" data-precio="55"><img src="https://foxsteel.com.mx/wp-content/uploads/2024/07/Latte-cafe-1.jpg"><h4>Latte</h4><p>$75</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="50"><img src="https://www.sharmispassions.com/wp-content/uploads/2012/07/espresso-coffee-recipe04-500x375.jpg"><h4>Espresso</h4><p>$60</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="60"><img src="https://www.nescafe.com/mx/sites/default/files/2024-09/Nes_ConEco3.0_B2_Article24-YourCompleteCoffeeCupGuide_Image%204-1066%20%C3%97%20970.jpg"><h4>Capuchino</h4><p>$85</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="70"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_s8H4eRdJxRBGxmfYL7VdTPR7cx5xR5mv0w&s"><h4>Americano</h4><p>$70</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="65"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKuP0qJm2aK8sYe_k1lMNOhkzHVQ0uN7FB1w&s"><h4>Caramel Machiato</h4><p>$85</p><button class="agregar">Agregar</button></div>
+      </div>
+    </div>
+
+    <!-- Postres -->
+    <div class="categoria">
+      <h3>Postres</h3>
+      <div class="productos-grid">
+        <div class="producto" data-precio="40"><img src="https://images.aws.nestle.recipes/resized/6112958c9af0f0a7ebadbb053faa2f73_bak---03---cherry-berry-cheesecake-657_edit_1080_850.jpg"><h4>Cheesecake</h4><p>$50</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="35"><img src="https://i.blogs.es/22b5c5/brownie/1200_900.jpg"><h4>Brownie</h4><p>$40</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="38"><img src="https://images.aws.nestle.recipes/resized/5b069c3ed2feea79377014f6766fcd49_Original_NTH_Chocolate_Chip_Cookie_448_448.jpg"><h4>Galletas</h4><p>$35</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="45"><img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/72899b5011c1459439c407566fc4c81e/Derivates/b7be5ad28c919f4ab83bb928d84a5510a08f563a.jpg"><h4>Pay de Limon</h4><p>$50</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="50"><img src= "https://www.giallozafferano.es/images/3-399/Tiramisu_1200x800.jpg"><h4>Tiramisu</h4><p>$60</p><button class="agregar">Agregar</button></div>
+      </div>
+    </div>
+
+    <!-- Alimentos -->
+    <div class="categoria">
+      <h3>Alimentos</h3>
+      <div class="productos-grid">
+        <div class="producto" data-precio="70"><img src="https://www.hola.com/horizon/landscape/02529a5e2bbe-pollo-mozarela-adobe-t.jpg"><h4>Panini</h4><p>$75</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="65"><img src="https://recetinas.com/wp-content/uploads/2018/06/ensalada-cesar.jpg"><h4>Ensalada Cesar </h4><p>$80</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="68"><img src="https://cdn7.kiwilimon.com/brightcove/8634/640x640/8634.jpg.webp"><h4>Club Sándwich</h4><p>$80</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="75"><img src="https://thekitchengirl.com/wp-content/uploads/veggie-sandwich-b_37.jpg"><h4>Sándwich Veggie</h4><p>$70</p><button class="agregar">Agregar</button></div>
+        <div class="producto" data-precio="80"><img src="https://freshchoice.imgix.net/assets/smoked-salmon-bagel-1.jpg"><h4>Bagel de Salmón</h4><p>$80</p><button class="agregar">Agregar</button></div>
+      </div>
+    </div>
+  </section>
+
+
+<section id="historia" class="section">
+  <h2 data-es="Nuestra historia" data-en="Our story">Nuestra historia</h2>
+  <p data-es="Mr. Clock’s Coffee nació con la idea de disfrutar el tiempo con una taza de café, inspirados en la calma de una tarde de otoño."
+     data-en="Mr. Clock’s Coffee was born from the idea of enjoying time with a cup of coffee, inspired by the calm of an autumn afternoon.">
+     Mr. Clock’s Coffee nació con la idea de disfrutar el tiempo con una taza de café, inspirados en la calma de una tarde de otoño.
+  </p>
+  <img src="https://gasup.com.mx/cdn/shop/articles/UC8A1834.jpg?v=1727029527&width=2048" alt="Historia del café">
+</section>
+
+   
+    <section id="promociones" class="section carrusel">
+      <h2 data-es="Promociones" data-en="Promotions">Promociones</h2>
+      <div class="slides">
+        <img src="https://i.pinimg.com/736x/dc/bb/8a/dcbb8aeeeb3e7a9593793cb259a8e7bb.jpg" alt="Promo1" class="slide active">
+        <img src="https://i.pinimg.com/736x/08/4d/c8/084dc89eb3506f0ddb3e56189bc00f58.jpg" alt="Promo2" class="slide">
+        <img src="https://i.pinimg.com/736x/64/e1/6a/64e16a0d87a741abbbde37e7ab1faf79.jpg" alt="Promo3" class="slide">
+      </div>
+      <div class="carrusel-btns">
+        <button id="prev">‹</button>
+        <button id="next">›</button>
+      </div>
+      <canvas id="qrCanvas"></canvas>
+    </section>
+
+<section id="ubicacion">
+    <h2>Encuéntranos</h2>
+   <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1860.5210464412385!2d-101.71045493778279!3d21.150726142164462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx!4v1763048229731!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe>
+     </section>
+
+<section id="pedido">
+    <h2>Haz tu pedido</h2>
+    <form id="pedidoForm">
+      <label>Nombre:</label>
+      <input type="text" id="nombre" required>
+
+      <label>¿Delivery?</label>
+      <input type="checkbox" id="delivery"> Sí
+      <div id="direccionContainer" style="display:none;">
+        <label>Dirección:</label>
+        <input type="text" id="direccion">
+      </div>
+
+     <div id="listaPedido">
+     <h3>Productos:</h3>
+     <ul id="lista-productos"></ul>
+     </div>
+
+
+      <label>Total:</label>
+      <input type="text" id="total" readonly>
+      <button type="button" id="confirmar">Confirmar pedido</button>
+
+      <button type="button" id="vozPedido">🔊 Escuchar Pedido</button>
+      <button type="button" id="btnAmbiental">▶ Reproducir Música</button>
+
+
+    </form>
+    <canvas id="qr-code"></canvas>
+     </section> 
+     
+<aside class="info-extra">
+  <h3>Información adicional</h3>
+  <p>Recuerda que puedes seguir tu pedido en tiempo real.</p>
+  <p>Tiempo estimado de entrega: 10–15 minutos.</p>
+</aside>
+
+   <footer>
+    <p data-es="© 2025 Mr. Clock’s Coffee | Sabores que detienen el tiempo" 
+       data-en="© 2025 Mr. Clock’s Coffee | Flavors that stop time">
+       © 2025 Mr. Clock’s Coffee | Sabores que detienen el tiempo
+    </p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="script.js/script.js"></script>
+</body>
+</html>  

@@ -1,0 +1,422 @@
+/* =========================================================
+   RESET — GENERAL
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #1a1a1a;
+  color: #f5f5f5;
+  overflow-x: hidden;
+  transition: background .3s, color .3s;
+}
+
+/* =========================================================
+   PARTICLES CANVAS  — FONDO ANIMADO CORREGIDO
+   ========================================================= */
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: -10;
+  pointer-events: none;
+  opacity: 0.28;
+}
+
+/* =========================================================
+   SECCIONES
+   ========================================================= */
+.section {
+  display: none;
+  padding: 140px 40px;
+  min-height: 100vh;
+}
+
+.section.active {
+  display: block;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #d4b48c;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #d4b48c;
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   MENÚ
+   ========================================================= */
+nav.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+nav.menu ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 18px;
+  transition: .3s;
+}
+
+nav.menu ul li a:hover {
+  color: #d4b48c;
+}
+
+#menuBtn {
+  display: none;
+}
+
+/* =========================================================
+   CONTROLES (MODO LECTURA — TRADUCTOR)
+   ========================================================= */
+.controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.controls button,
+.controls select {
+  background: #d4b48c;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.controls button:hover,
+.controls select:hover {
+  background: #b8966d;
+}
+
+/* =========================================================
+   INICIO — VIDEO SOLO AQUÍ
+   ========================================================= */
+
+#inicio {
+  position: relative;
+  overflow: hidden;
+}
+
+#inicio h2,
+#inicio p {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+#inicio h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+#inicio p {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+#videoFondo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: brightness(.55) contrast(.98);
+  pointer-events: none;
+}
+#videoFondo {
+  mix-blend-mode: lighten;
+}
+
+/* =========================================================
+   PRODUCTOS — CATEGORÍAS SEPARADAS
+   ========================================================= */
+.categoria {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+}
+
+.categoria h3 {
+  font-size: 30px;
+  color: #d4b48c;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.producto {
+  background: #262626;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,.12);
+  transition: .3s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+  background: #303030;
+}
+
+.producto img {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.producto h4 {
+  font-size: 22px;
+}
+
+.producto p {
+  font-size: 19px;
+  color: #d4b48c;
+}
+
+.producto button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  background: #d4b48c;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.producto button:hover {
+  background: #b8966d;
+}
+
+/* =========================================================
+   HISTORIA
+   ========================================================= */
+#historia p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+#historia img {
+  width: 100%;
+  max-width: 900px;
+  display: block;
+  margin: 25px auto;
+  border-radius: 15px;
+}
+
+/* =========================================================
+   PROMOCIONES — CARRUSEL
+   ========================================================= */
+
+.carrusel {
+  text-align: center;
+}
+
+.slides {
+  position: relative;
+  width: 80%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.slide.active {
+  display: block;
+}
+
+.carrusel-btns button {
+  margin: 15px;
+  background: #d4b48c;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   UBICACIÓN
+   ========================================================= */
+#ubicacion iframe {
+  display: block;
+  margin: auto;
+  width: 90%;
+  height: 400px;
+  border-radius: 15px;
+}
+
+/* =========================================================
+   PEDIDO
+   ========================================================= */
+#pedido form {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+#pedido label {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 18px;
+}
+
+#pedido input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+#pedido button {
+  background: #d4b48c;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+#listaPedido {
+  background: #222;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  background: #111;
+}
+
+footer p {
+  opacity: .8;
+}
+
+/* =========================================================
+   MODO LECTURA COMPLETO Y FUNCIONAL
+   ========================================================= */
+
+.modo-lectura {
+  background: #f6f1e5 !important;
+  color: #222 !important;
+}
+
+.modo-lectura * {
+  color: #222 !important;
+}
+
+.modo-lectura header {
+  background: rgba(255,255,255,0.7) !important;
+  backdrop-filter: blur(0px) !important;
+}
+
+.modo-lectura .producto {
+  background: #ffffff !important;
+  border-color: #ccc !important;
+}
+
+.modo-lectura footer {
+  background: #ffffff !important;
+}
+
+.modo-lectura #inicio #videoFondo {
+  filter: brightness(0.75) !important;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+  #menuBtn {
+    display: block;
+    font-size: 32px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+
+  nav.menu ul {
+    display: none;
+    flex-direction: column;
+    background: rgba(0,0,0,0.76);
+    position: absolute;
+    right: 25px;
+    top: 75px;
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  nav.menu ul.show {
+    display: flex;
+  }
+}
